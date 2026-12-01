@@ -1,0 +1,15 @@
+body h1, body h2, body h3, body h4, body h5, body h6,
+body .title,
+body h1.title,
+body .quarto-title h1,
+body .quarto-listing .listing-title,
+body .quarto-listing h3.listing-title,
+body .quarto-post .listing-title,
+body .quarto-post h3 a {
+  font-family: 'Geist', serif !important;
+}
+
+/* Lists */
+body main ul, body main ol, body main li {
+  font-family: 'Geist', serif !important;
+}
