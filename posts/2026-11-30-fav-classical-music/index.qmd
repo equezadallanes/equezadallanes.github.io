@@ -1,0 +1,22 @@
+---
+title: "Favorites: Classical Music"
+date: 11-30-2026
+categories: [Favorites]
+draft: false
+---
+
+
+This is a list of my favorite classical music works. I'll add to it periodically ... or not
+
+
+# Concertos
+
+Maurice Ravel's Piano Concerto in G Major, M. 83 - [[Apple Music](https://classical.music.apple.com/us/recording/maurice-ravel-1875-pp27-1796832189)]
+
+Eric Korngold's Violin Concerto in D Major
+
+Aaron Copland's Clarinet Concerto
+
+# Symphonic Works
+
+Beethoven's Symphony No. 2
